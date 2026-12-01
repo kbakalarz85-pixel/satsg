@@ -1,0 +1,17 @@
+{
+    "geode": "4.0.0",
+    "gd": {
+        "win": "2.2074",
+        "android": "2.2074"
+    },
+    "id": "twojanazwa.santahat",
+    "name": "Santa Hat",
+    "version": "v1.0.0",
+    "developer": "TwojNick",
+    "description": "Dodaje czapke Mikolaja na glowe gracza.",
+    "resources": {
+        "sprites": [
+            "resources/czapka.png"
+        ]
+    }
+}
